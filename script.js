@@ -19,7 +19,7 @@ bibelkenner2;Bibelkenner (2/2);Zitiere bei einem Besuch bei deiner Schwiegeroma 
 bmw;Konkurrenzkampf!;Mache unter Zeugen gegenüber Hannes mindestens 3 positive Bemerkungen zu BMW-Innovationen aus den letzten 5 Jahren. Dabei muss mindestens einmal der Satz „Da haben sie gegenüber Toyota schon die Nase vorn.“ fallen.;100;0;3;🚗
 nd;9dorf-Dynamics (1/2);Liefere mindestens ein fertiges Produkt aus (ausgenommen den Corolla, versteht sich). Das Produkt muss bei einer Produktpräsentation im Stil von Steve Jobs mindestens 3 Personen vorgestellt werden.;100;0;1;🛠️
 oppenheimer;Oppenheimer (2/2);Handelt es sich bei dem gelieferten Produkt um eine funktionierende Kartoffelkanone? Das gibt Extrapunkte, sofern sich bei der Vorführung niemand verletzt!;50;0;1;🛠️
-forrest-gump;Lauf, Forrest, lauf!;Gehe mit A.K. mindestens 15 km und 300 Höhenmeter wandern. Dabei darf weder davor noch währenddessen noch danach eine einzige Beschwerde fallen.;100;0;1;🥾
+forrest-gump;Lauf, Forrest, lauf!;Gehe mit A.K. mindestens 15 km und 300 Höhenmeter wandern. Dabei darf weder davor noch währenddessen noch danach eine einzige Beschwerde fallen.;100;1;1;🥾
 `
 
 const localPreviewBadKarmaCsv = `id;titel;beschreibung;punkte;counts;joker;symbol
