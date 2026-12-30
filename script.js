@@ -25,7 +25,7 @@ forrest-gump;Lauf, Forrest, lauf!;Gehe mit A.K. mindestens 15 km und 300 Höhenm
 const localPreviewBadKarmaCsv = `id;titel;beschreibung;punkte;counts;joker;symbol
 response;Geghostet;Du hast vergessen, deinen Freunden innerhalb von 48 Stunden auf eine Nachricht zu antworten? Oh, oh – das gibt 5 Punkte Abzug.;5;0;3;👻
 toolate;Zu spät;Du bist nicht zur vereinbarten Zeit bei einer Verabredung und hast nicht mindestens 30 Minuten vorher Bescheid gesagt? Das gibt leider pro Minute einen Punkt Abzug.;1;0;10;⏰
-handyfrei;Handyfreie Zeit;A.K. hat die Macht, einmal pro Tag 30 Minuten handyfreie Zeit einzuberufen. Für jeden Blick auf das Handy gehen 5 Karma-Punkte verloren.;5;0;3;📵
+handyfrei;Handyfreie Zeit;A.K. hat die Macht, einmal pro Tag 30 Minuten handyfreie Zeit einzuberufen. Für jeden Blick auf das Handy gehen 5 Karma-Punkte verloren.;5;1;3;📵
 `;
 
 const countdownElements = {
